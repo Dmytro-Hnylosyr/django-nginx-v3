@@ -26,6 +26,7 @@ SECRET_KEY = 'django-insecure-j6t-r$rj4en!ym$@ha*f4c^o(9mefhrgm1cvc2hw5o2s$s-c%#
 DEBUG = True
 
 ALLOWED_HOSTS = [
+    '192.168.56.12',
     '127.0.0.1',
     'localhost',
     '*',
